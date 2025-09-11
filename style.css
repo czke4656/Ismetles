@@ -6,8 +6,15 @@ body {
 header {
     text-align: center;
 }
+
+section {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    margin: 10px;
+}
 h1 {
     color: goldenrod;
+    margin: 10px;
 }
 h2 {
     background-color: chocolate;
@@ -17,21 +24,50 @@ h2 {
     margin: auto;
     border-radius: 10px;
     max-width: 600px;
+    margin: 10x;
 }
  
 a {
     text-align: center;
     text-decoration: none;
-    color: blue;
+    color: goldenrod;
+    border-style: solid;
+    border-color: blue;
+    border-radius: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav {
+    margin: 10px;
 }
 p {
+    background-color: rgb(172, 11, 43);
+    color: goldenrod;
+    border-style: solid;
+    border-color: goldenrod;
     text-align: center;
-    border-color: blue;
-    color: blue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: auto;
+    border-radius: 10px;
+    max-width: 600px;
 }
 
 img {
     max-width: 600px;
     max-height: 500px;
     border-radius: 10px;
+    border-color: blue;
+    border-style: solid;
+}
+
+@media screen and (max-width: 970px) {
+    section {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    img {
+        max-width: 380px;
+    }
 }
